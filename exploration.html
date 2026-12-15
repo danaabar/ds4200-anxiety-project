@@ -3,88 +3,664 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Explore the Data</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore the Data | Understanding Anxiety</title>
+    <link rel="stylesheet" href="exploration.css">
 </head>
 
 <body>
 
-    <nav>
-    <a href="index.html">← Home</a>
-</nav>
+    <header class="explore-header">
 
-    <header>
+        <div class="eyebrow">Northeastern University · DS 4200</div>
+
         <h1>Beyond Demographics</h1>
-        <p>How do our daily habits relate to anxiety?</p>
+
+        <p>
+            Exploring how stress, sleep, caffeine consumption,
+            and occupation relate to anxiety levels.
+        </p>
+
     </header>
 
-    <div class="topics">
+    <div class="research-nav">
+    <a href="index.html" class="home-link">← Home</a>
+    <a href="#gender">01 Gender</a>
+    <a href="#lifestyle">02 Lifestyle</a>
+    <a href="#occupation">03 Occupation</a>
+    <a href="#connections">04 Connections</a>
+    <a href="#conclusion">05 Conclusion</a>
+</div>
+    <main class="research-main">
 
-        <div class="topic">
-            <h2>01 | Gender</h2>
-            <h3>Does gender make a difference?</h3>
-            <p>Comparing anxiety levels between men and women.</p>
+        <!-- Gender Comparison -->
 
-            <button onclick="showChart('gender_comparison.html')">
-                Explore Comparison
-            </button>
+        <section class="research-section" id="gender">
+
+            <div class="section-number">01 / Demographics</div>
+
+            <h2>Does Gender Make a Difference?</h2>
+
+            <p class="section-intro">
+                We began by exploring whether anxiety levels differ
+                between men and women. Rather than comparing overall
+                averages alone, we grouped observations based on
+                similar stress levels, sleep duration, and caffeine
+                consumption to make more meaningful comparisons.
+            </p>
+
+            <div class="chart-container">
+
+                <iframe
+                    src="gender_comparison.html"
+                    class="gender-chart"
+                    title="Interactive gender comparison">
+                </iframe>
+
+            </div>
+
+            <div class="chart-explanation">
+
+                <div>
+
+                    <h3>Understanding the Visualization</h3>
+
+                    <p>
+                        Each point represents a group with similar
+                        lifestyle characteristics. The x-axis represents
+                        women's average anxiety, while the y-axis
+                        represents men's average anxiety.
+                    </p>
+
+                    <p>
+                        The diagonal line represents equal anxiety
+                        levels. Points above the line indicate higher
+                        average anxiety among men, while points below
+                        indicate higher average anxiety among women.
+                        Point size represents the number of observations
+                        within each group.
+                    </p>
+
+                </div>
+
+                <div>
+
+                    <h3>Interactive Exploration</h3>
+
+                    <ul>
+                        <li>
+                            Use the dropdown to color groups by
+                            sleep, caffeine, or stress.
+                        </li>
+
+                        <li>
+                            Select categories through the legend.
+                        </li>
+
+                        <li>
+                            Adjust the slider to highlight groups
+                            with larger gender differences.
+                        </li>
+
+                        <li>
+                            Hover over points to view exact anxiety
+                            scores and group sizes.
+                        </li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="finding-highlight">
+
+                <div class="finding-number">
+                    <strong>0.89</strong>
+                    <span>Largest observed gender gap</span>
+                </div>
+
+                <div class="finding-description">
+
+                    <h3>What We Found</h3>
+
+                    <p>
+                        Most points appear close to the diagonal line,
+                        suggesting that men and women with similar
+                        lifestyle characteristics generally have
+                        similar average anxiety levels.
+                    </p>
+
+                    <p>
+                        The largest observed difference was
+                        approximately 0.89 points. This motivated
+                        us to investigate lifestyle factors more
+                        closely rather than focusing on gender alone.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <p class="method-note">
+                This comparison focuses on men and women and
+                does not include the Other gender category.
+            </p>
+
+        </section>
+
+
+        <!-- Lifestyle Dashboard -->
+
+        <section class="research-section" id="lifestyle">
+
+            <div class="section-number">02 / Lifestyle</div>
+
+            <h2>How Do Our Daily Habits Relate to Anxiety?</h2>
+
+            <p class="section-intro">
+                After observing relatively small gender differences
+                within comparable lifestyle groups, we shifted our
+                attention toward stress, sleep, and caffeine.
+                We chose these factors because they are aspects
+                of everyday life that may change over time.
+            </p>
+
+            <div class="chart-container">
+
+                <iframe
+                    src="lifestyle_chart.html"
+                    class="lifestyle-chart"
+                    title="Interactive stress, sleep and caffeine dashboard"
+                    loading="lazy">
+                </iframe>
+
+            </div>
+
+            <div class="chart-explanation">
+
+                <div>
+
+                    <h3>Understanding the Visualizations</h3>
+
+                    <p>
+                        <strong>Stress:</strong>
+                        The bar chart compares average anxiety
+                        across stress levels from 1 to 10.
+                        Bar height represents average anxiety,
+                        while color highlights the selected
+                        stress range.
+                    </p>
+
+                    <p>
+                        <strong>Sleep:</strong>
+                        The first boxplot compares anxiety
+                        distributions across three sleep categories,
+                        allowing us to examine medians, variability,
+                        and potential outliers.
+                    </p>
+
+                    <p>
+                        <strong>Caffeine:</strong>
+                        The second boxplot compares anxiety
+                        distributions across three daily caffeine
+                        consumption categories.
+                    </p>
+
+                    <p>
+                        The black markers represent overall
+                        average anxiety within each lifestyle
+                        category for the selected gender.
+                    </p>
+
+                </div>
+
+                <div>
+
+                    <h3>Interactive Exploration</h3>
+
+                    <ul>
+                        <li>
+                            Switch between men and women using
+                            the radio buttons.
+                        </li>
+
+                        <li>
+                            Click and drag across the stress chart
+                            to select a range of stress levels.
+                        </li>
+
+                        <li>
+                            Observe how both boxplots update
+                            based on the selected range.
+                        </li>
+
+                        <li>
+                            Compare the selected distributions
+                            with the black average markers.
+                        </li>
+
+                        <li>
+                            Hover over the bars to view averages
+                            and observation counts.
+                        </li>
+                    </ul>
+
+                    <div class="interaction-tip">
+
+                        <strong>Try This</strong>
+
+                        <p>
+                            Select stress levels 8 through 10.
+                            Compare the sleep and caffeine
+                            distributions, then repeat the process
+                            using a lower stress range.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <h3 class="findings-heading">What We Found</h3>
+
+            <div class="lifestyle-findings">
+
+                <div class="finding-card">
+
+                    <span class="finding-label">Stress</span>
+
+                    <strong>1.91 → 5.95</strong>
+
+                    <p>
+                        Average anxiety increases from
+                        approximately 1.91 at stress level 1
+                        to 5.95 at stress level 10.
+                    </p>
+
+                </div>
+
+                <div class="finding-card">
+
+                    <span class="finding-label">Sleep</span>
+
+                    <strong>5.35 vs. 2.97</strong>
+
+                    <p>
+                        The shortest sleep category has a higher
+                        average anxiety score than the longest
+                        sleep category.
+                    </p>
+
+                </div>
+
+                <div class="finding-card">
+
+                    <span class="finding-label">Caffeine</span>
+
+                    <strong>3.23 → 5.31</strong>
+
+                    <p>
+                        Average anxiety increases between
+                        the lowest and highest caffeine
+                        consumption categories.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <p class="method-note">
+                These values summarize men and women combined.
+                The interactive dashboard allows each gender
+                to be examined separately.
+            </p>
+
+            <p>
+                Together, these visualizations highlight the
+                importance of examining sleep and caffeine
+                consumption alongside stress rather than
+                considering each factor independently.
+            </p>
+
+        </section>
+
+
+        <!-- Occupation -->
+
+        <section class="research-section" id="occupation">
+
+            <div class="section-number">03 / Occupation</div>
+
+            <h2>Does Your Occupation Make a Difference?</h2>
+
+            <p class="section-intro">
+                Different occupations may involve different
+                routines and lifestyle habits. We wanted to
+                investigate whether occupations with higher
+                average anxiety also display distinctive
+                lifestyle patterns.
+            </p>
+
+            <div class="chart-container">
+
+                <iframe
+                    src="occupation.html"
+                    class="occupation-chart"
+                    title="Lifestyle differences across occupations"
+                    loading="lazy">
+                </iframe>
+
+            </div>
+
+            <div class="chart-explanation">
+
+                <div>
+
+                    <h3>Understanding the Visualization</h3>
+
+                    <p>
+                        The diverging dot plot compares lifestyle
+                        habits across occupations. Each point
+                        represents the percentage difference
+                        between an occupation's average and the
+                        overall dataset average for the selected habit.
+                    </p>
+
+                    <p>
+                        The vertical line at zero represents
+                        the overall average. Occupations are
+                        ordered by average anxiety, while color
+                        distinguishes occupations with above-average
+                        and below-average anxiety levels.
+                    </p>
+
+                </div>
+
+                <div>
+
+                    <h3>Interactive Exploration</h3>
+
+                    <ul>
+                        <li>
+                            Select caffeine, sleep, stress,
+                            alcohol, exercise, or diet.
+                        </li>
+
+                        <li>
+                            Compare occupations on either side
+                            of the zero reference line.
+                        </li>
+
+                        <li>
+                            Hover over points to view exact
+                            averages and percentage differences.
+                        </li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="finding-highlight">
+
+                <div class="finding-number">
+
+                    <strong>~50%</strong>
+
+                    <span>Above-average caffeine consumption</span>
+
+                </div>
+
+                <div class="finding-description">
+
+                    <h3>What We Found</h3>
+
+                    <p>
+                        Caffeine consumption stands out among
+                        several occupations with higher average
+                        anxiety levels. Engineers, doctors, and
+                        lawyers consume approximately 49% to 50%
+                        more caffeine than the overall dataset average.
+                    </p>
+
+                    <p>
+                        This pattern raises questions about how
+                        occupational routines and lifestyle
+                        habits may relate to anxiety.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <p class="method-note">
+                These differences do not establish that
+                occupation or caffeine consumption causes anxiety.
+            </p>
+
+        </section>
+
+
+        <!-- Sankey Diagram -->
+
+        <section class="research-section" id="connections">
+
+            <div class="section-number">04 / Connections</div>
+
+            <h2>Connecting Stress, Sleep, and Anxiety</h2>
+
+            <p class="section-intro">
+                Our previous visualizations examined individual
+                lifestyle factors and their relationships with
+                anxiety. We now bring these factors together
+                to explore how stress, sleep duration, and
+                anxiety categories are interconnected.
+            </p>
+
+            <div class="chart-container">
+
+                <iframe
+                    src="sankey_anxiety.html"
+                    class="sankey-chart"
+                    title="Sankey diagram connecting stress, sleep and anxiety"
+                    loading="lazy">
+                </iframe>
+
+            </div>
+
+            <div class="chart-explanation">
+
+                <div>
+
+                    <h3>Understanding the Visualization</h3>
+
+                    <p>
+                        The Sankey diagram connects three variables:
+                        stress, sleep duration, and anxiety.
+                        Each node represents a category, while
+                        the width of each connection represents
+                        the number of observations shared
+                        between two categories.
+                    </p>
+
+                    <p>
+                        Wider connections indicate larger groups,
+                        making it easier to identify prominent
+                        relationships within the dataset.
+                    </p>
+
+                </div>
+
+                <div>
+
+                    <h3>Interactive Exploration</h3>
+
+                    <ul>
+                        <li>
+                            Hover over connections to reveal
+                            exact observation counts.
+                        </li>
+
+                        <li>
+                            Compare sleep patterns across
+                            different stress levels.
+                        </li>
+
+                        <li>
+                            Identify which sleep categories
+                            are most strongly associated
+                            with high anxiety.
+                        </li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="finding-highlight">
+
+                <div class="finding-number">
+
+                    <strong>98%</strong>
+
+                    <span>Of the high-anxiety group</span>
+
+                </div>
+
+                <div class="finding-description">
+
+                    <h3>What We Found</h3>
+
+                    <p>
+                        One of the most noticeable patterns is
+                        the relationship between short sleep
+                        and high anxiety. Of the 1,014 observations
+                        categorized as having high anxiety,
+                        995 fall into the under-six-hours
+                        sleep category.
+                    </p>
+
+                    <p>
+                        Short sleep is also more common within
+                        the high-stress group than within the
+                        low-stress group. These findings reinforce
+                        the importance of examining multiple
+                        lifestyle factors together.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <p class="method-note">
+                The connections represent aggregated associations
+                between categories, not individual trajectories
+                or causal relationships.
+            </p>
+
+        </section>
+
+
+        <!-- Overall Conclusion -->
+
+        <section class="conclusion" id="conclusion">
+
+    <div class="conclusion-label">05 / Conclusion</div>
+
+    <h2 class="conclusion-title">Summary of Findings</h2>
+
+    <div class="summary-stats">
+
+        <div class="summary-stat">
+            <strong>0.89</strong>
+            <h3>Gender Differences</h3>
+            <p>Largest anxiety score gap between comparable groups of men and women.</p>
         </div>
 
-        <div class="topic">
-            <h2>02 | Lifestyle</h2>
-            <h3>How do daily habits relate to anxiety?</h3>
-            <p>Exploring stress, sleep, and caffeine consumption.</p>
-
-            <button onclick="showChart('men_dashboard.html')">
-                Explore Men
-            </button>
-
-            <button onclick="showChart('women_dashboard.html')">
-                Explore Women
-            </button>
+        <div class="summary-stat">
+            <strong>1.91 – 5.95</strong>
+            <h3>Stress Levels</h3>
+            <p>Average anxiety scores at the lowest and highest stress levels.</p>
         </div>
 
-        <div class="topic">
-            <h2>03 | Occupation</h2>
-            <h3>Does occupation make a difference?</h3>
-            <p>Comparing lifestyle habits across professions.</p>
-
-            <button onclick="showChart('occupation.html')">
-                Explore Occupations
-            </button>
+        <div class="summary-stat">
+            <strong>98%</strong>
+            <h3>Sleep Duration</h3>
+            <p>Percentage of the high-anxiety group sleeping less than six hours.</p>
         </div>
 
     </div>
 
-    <section id="visualization" style="display: none;">
-        <iframe id="chart"
-                title="Interactive Visualization"
-                width="100%"
-                height="750">
-        </iframe>
-    </section>
+    <div class="summary-discussion">
 
-    <section>
-        <h2>Key Findings</h2>
         <p>
-            Anxiety levels appear similar between men and women
-            in comparable groups. Lifestyle factors such as stress,
-            sleep, and caffeine consumption show relationships
-            with anxiety levels.
+            When we began this project, we wanted to understand
+            whether demographic characteristics or lifestyle habits
+            could provide more insight into anxiety levels. Our gender
+            comparison revealed relatively small differences between
+            men and women with similar stress levels, sleep duration,
+            and caffeine consumption.
         </p>
-    </section>
+
+        <p>
+            Our lifestyle visualizations showed that higher stress,
+            shorter sleep duration, and greater caffeine consumption
+            were associated with higher anxiety scores. We also found
+            that engineers, doctors, and lawyers had approximately
+            50% higher caffeine consumption than the dataset average.
+            The Sankey diagram further highlighted the connections
+            between stress, sleep, and anxiety.
+        </p>
+
+        <p>
+            Overall, our findings suggest that examining lifestyle
+            factors together can provide valuable insight into
+            differences in anxiety levels within our dataset.
+        </p>
+
+    </div>
+
+    <div class="summary-reflection">
+
+        <div class="reflection-item">
+            <h3>Limitations</h3>
+            <p>
+                Our findings represent associations rather than
+                causation. Group averages may conceal individual
+                differences, and our gender comparison and lifestyle
+                dashboard exclude the Other gender category.
+            </p>
+        </div>
+
+        <div class="reflection-item">
+            <h3>Future Research</h3>
+            <p>
+                We would like to explore additional factors such as
+                physical activity, alcohol consumption, and family
+                history, include all gender categories, and examine
+                how changes in lifestyle habits relate to anxiety
+                over time.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+        <div class="back-home">
+            <a href="index.html">← Return to Homepage</a>
+            <a href="#">Back to Top ↑</a>
+        </div>
+
+    </main>
 
     <footer>
-    <p>Created by Dana, Lillian, and Massa</p>
-    <p>Northeastern University | DS 4200 | Fall 2026</p>
-</footer>
 
-    <script>
-        function showChart(file) {
-            document.getElementById("chart").src = file;
-            document.getElementById("visualization").style.display = "block";
-        }
-    </script>
+        <p>Created by Dana, Lillian, and Massa</p>
+
+        <p>Northeastern University · DS 4200 · Fall 2026</p>
+
+    </footer>
 
 </body>
 </html>

@@ -3,13 +3,18 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Exploring Anxiety</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Understanding Anxiety Through Data</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <header class="home-header">
+
+        <div class="course-label">
+            Northeastern University · DS 4200
+        </div>
 
         <h1>Understanding Anxiety Through Data</h1>
 
@@ -19,8 +24,9 @@
         </h3>
 
         <a href="exploration.html" class="explore-button">
-            Explore the Data
+            Explore the Data →
         </a>
+
     </header>
 
     <div class="statistics">
@@ -32,43 +38,317 @@
 
         <div class="stat">
             <h2>19</h2>
-            <p>Variables</p>
+            <p>Attributes</p>
         </div>
 
         <div class="stat">
-            <h2>3</h2>
-            <p>Research Topics</p>
+            <h2>4</h2>
+            <p>Research Questions</p>
         </div>
 
     </div>
 
-    <div class="home-content">
+    <main class="home-main">
 
-        <div class="home-box">
-            <h2>Project Overview</h2>
+        <!-- Project Introduction -->
+
+        <section class="home-section">
+
+            <h2>Why Anxiety?</h2>
+
             <p>
-                Our project explores the relationship between
-                lifestyle habits, demographic factors, and
-                anxiety levels. We aim to better understand
-                how everyday habits relate to anxiety.
+                Anxiety is something many people experience,
+                but the factors associated with it can vary
+                significantly from person to person. We wanted
+                to explore whether demographic characteristics
+                or everyday lifestyle habits provide more insight
+                into differences in anxiety levels.
             </p>
+
+            <p>
+                We were particularly interested in stress, sleep,
+                and caffeine consumption because these are factors
+                that many of us encounter in our daily lives.
+                Through interactive visualizations, our goal is
+                to identify patterns, compare different groups,
+                and explore how these factors relate to one another.
+            </p>
+
+        </section>
+
+
+        <!-- Research Questions -->
+
+        <section class="home-section">
+
+            <h2>Our Research Questions</h2>
+
+            <div class="question-grid">
+
+                <a href="exploration.html#gender"
+                   class="research-question">
+
+                    <span>01</span>
+
+                    <div>
+                        <h3>Gender Differences</h3>
+                        <p>
+                            Do men and women with similar lifestyle
+                            habits experience different levels
+                            of anxiety?
+                        </p>
+                    </div>
+
+                </a>
+
+                <a href="exploration.html#lifestyle"
+                   class="research-question">
+
+                    <span>02</span>
+
+                    <div>
+                        <h3>Lifestyle Habits</h3>
+                        <p>
+                            How are stress, sleep, and caffeine
+                            consumption associated with anxiety,
+                            and do these relationships differ by gender?
+                        </p>
+                    </div>
+
+                </a>
+
+                <a href="exploration.html#occupation"
+                   class="research-question">
+
+                    <span>03</span>
+
+                    <div>
+                        <h3>Occupational Differences</h3>
+                        <p>
+                            How do lifestyle habits vary across
+                            occupations, particularly those with
+                            higher average anxiety levels?
+                        </p>
+                    </div>
+
+                </a>
+
+                <a href="exploration.html#connections"
+                   class="research-question">
+
+                    <span>04</span>
+
+                    <div>
+                        <h3>Connections Between Factors</h3>
+                        <p>
+                            How are stress, sleep duration,
+                            and anxiety levels interconnected?
+                        </p>
+                    </div>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Dataset -->
+
+        <section class="home-section">
+
+            <h2>Understanding Our Data</h2>
+
+            <p>
+                Our dataset contains 11,000 observations and
+                19 attributes, including both numerical and
+                categorical variables. We organized these attributes
+                into four categories to better understand the
+                different factors associated with anxiety.
+            </p>
+
+            <div class="data-grid">
+
+                <div class="data-group">
+
+                    <h3>Demographics</h3>
+
+                    <p>
+                        Age, gender, and occupation allow us
+                        to compare anxiety levels across
+                        different demographic groups.
+                    </p>
+
+                </div>
+
+                <div class="data-group">
+
+                    <h3>Lifestyle Habits</h3>
+
+                    <p>
+                        Sleep duration, physical activity,
+                        caffeine intake, alcohol consumption,
+                        smoking, and diet quality help us
+                        investigate everyday habits.
+                    </p>
+
+                </div>
+
+                <div class="data-group">
+
+                    <h3>Physical Symptoms</h3>
+
+                    <p>
+                        Heart rate, breathing rate, sweating,
+                        and dizziness provide information
+                        about physical symptoms associated
+                        with anxiety.
+                    </p>
+
+                </div>
+
+                <div class="data-group">
+
+                    <h3>Psychological and Health Factors</h3>
+
+                    <p>
+                        Anxiety levels, stress levels, family
+                        history, medication, therapy sessions,
+                        and recent major life events provide
+                        additional context for our analysis.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <p class="data-source">
+
+                <strong>Data Source:</strong>
+
+                <a href="https://www.kaggle.com/datasets/natezhang123/social-anxiety-dataset"
+                   target="_blank"
+                   rel="noopener">
+
+                    Social Anxiety Dataset — Kaggle
+
+                </a>
+
+                <br>
+
+                File: enhanced_anxiety_dataset.csv
+
+            </p>
+
+        </section>
+
+
+        <!-- Data Preparation -->
+
+        <section class="home-section">
+
+            <h2>Data Preparation</h2>
+
+            <p>
+                To make comparisons more meaningful, we grouped
+                selected numerical attributes, including sleep
+                duration, caffeine consumption, and stress levels,
+                into categories.
+            </p>
+
+            <p>
+                We also calculated group averages, observation
+                counts, and percentage differences where appropriate.
+                These transformations allowed us to compare
+                demographic groups, lifestyle habits, and
+                occupations more effectively.
+            </p>
+
+            <p class="data-note">
+                Our analysis focuses on identifying associations
+                within the dataset rather than establishing
+                cause-and-effect relationships.
+            </p>
+
+        </section>
+
+
+        <!-- References -->
+
+        <section class="home-section">
+
+            <h2>Background Research</h2>
+
+            <p>
+                The following resources helped provide background
+                information on anxiety and motivated our exploration
+                of lifestyle-related factors.
+            </p>
+
+            <div class="references">
+
+                <div class="reference">
+
+                    <h3>Anxiety Disorder Statistics and Facts</h3>
+
+                    <p>Anxiety Centre</p>
+
+                    <a href="https://www.anxietycentre.com/statistics/anxiety-disorder-statistics-facts/"
+                       target="_blank"
+                       rel="noopener">
+                        Read source ↗
+                    </a>
+
+                </div>
+
+                <div class="reference">
+
+                    <h3>
+                        An Observational Study on the Impact
+                        of Caffeine and Anxiety in College Students
+                    </h3>
+
+                    <p>University of Maryland</p>
+
+                    <a href="https://api.drum.lib.umd.edu/server/api/core/bitstreams/a960afd5-84e5-418c-913c-b59592a0ec83/content"
+                       target="_blank"
+                       rel="noopener">
+                        Read source ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Explore -->
+
+        <div class="home-end">
+
+            <h2>What does the data reveal?</h2>
+
+            <p>
+                Explore our interactive visualizations to discover
+                patterns and relationships within the dataset.
+            </p>
+
+            <a href="exploration.html" class="explore-button">
+                Explore Our Findings →
+            </a>
+
         </div>
 
-        <div class="home-box">
-            <h2>What Are We Exploring?</h2>
-            <ul>
-                <li>Gender differences in anxiety</li>
-                <li>Stress, sleep, and caffeine consumption</li>
-                <li>Lifestyle habits across occupations</li>
-            </ul>
-        </div>
-
-    </div>
+    </main>
 
     <footer>
-    <p>Created by Dana, Lillian, and Massa</p>
-    <p>Northeastern University | DS 4200 | Fall 2026</p>
-</footer>
+
+        <p>Created by Dana, Lillian, and Massa</p>
+
+        <p>Northeastern University · DS 4200 · Fall 2026</p>
+
+    </footer>
 
 </body>
 </html>
