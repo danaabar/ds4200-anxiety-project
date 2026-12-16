@@ -171,8 +171,12 @@ nav span {
 }
 
 .gender-chart {
-    max-width: 700px;
-    height: 540px;
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    height: 550px;
+    margin: 0 auto;
+    border: none;
 }
 
 .lifestyle-chart {
