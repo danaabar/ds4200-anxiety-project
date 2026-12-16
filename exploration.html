@@ -29,7 +29,8 @@
     <a href="#lifestyle">02 Lifestyle</a>
     <a href="#occupation">03 Occupation</a>
     <a href="#connections">04 Connections</a>
-    <a href="#conclusion">05 Conclusion</a>
+    <a href="#background">05 Background</a>
+<a href="#conclusion">06 Conclusion</a>
 </div>
     <main class="research-main">
 
@@ -560,36 +561,120 @@
             </p>
 
         </section>
+        <section class="research-section" id="background">
+
+    <div class="section-number">05 / PERSONAL BACKGROUND</div>
+
+    <h2>Beyond Lifestyle: Family History and Life Events</h2>
+
+    <p class="section-intro">
+        While our previous visualizations focused on everyday habits,
+        we also wanted to explore factors that may be outside an
+        individual's control, particularly family history of anxiety
+        and recent major life events.
+    </p>
+
+    <div class="chart-container">
+        <iframe src="background.html"
+                class="background-chart"
+                title="Family History and Life Events">
+        </iframe>
+    </div>
+
+    <div class="chart-explanation">
+        <div>
+            <h3>Understanding the visualization</h3>
+
+            <p>
+                We chose an interactive donut chart to examine the
+                distribution of individuals with high anxiety scores
+                across four background categories: family history only,
+                life event only, both factors, and neither factor.
+            </p>
+
+            <p>
+                Each segment represents a different background category,
+                while its size represents the number of observations
+                with an anxiety score of 8 or higher.
+            </p>
+        </div>
+
+        <div>
+            <h3>Explore it yourself</h3>
+
+            <ul>
+                <li>Hover over each segment to view its observation count.</li>
+                <li>Compare the sizes of the four background categories.</li>
+                <li>Examine how family history and life events overlap
+                    within the high-anxiety group.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="finding-highlight">
+
+    <div class="finding-stat">
+        <strong>53.6%</strong>
+        <p>Of the high-anxiety group</p>
+    </div>
+
+    <div class="finding-text">
+        <h3>What We Found</h3>
+
+        <p>
+            Of the 1,014 observations with high anxiety,
+            544 (53.6%) had both a family history of anxiety
+            and a recent major life event.
+        </p>
+
+        <p>
+            Only 6.6% had neither factor. These findings
+            highlight the importance of considering personal
+            background alongside everyday lifestyle habits
+            when exploring anxiety.
+        </p>
+    </div>
+
+</div>
+
+<p class="method-note">
+    This visualization describes the composition of the
+    high-anxiety group rather than the likelihood of
+    developing anxiety within each background category.
+</p>
+
+</section>
 
 
         <!-- Overall Conclusion -->
 
         <section class="conclusion" id="conclusion">
 
-    <div class="conclusion-label">05 / Conclusion</div>
+    <div class="conclusion-label">06 / Conclusion</div>
 
     <h2 class="conclusion-title">Summary of Findings</h2>
 
     <div class="summary-stats">
-
         <div class="summary-stat">
             <strong>0.89</strong>
             <h3>Gender Differences</h3>
             <p>Largest anxiety score gap between comparable groups of men and women.</p>
         </div>
-
         <div class="summary-stat">
             <strong>1.91 – 5.95</strong>
             <h3>Stress Levels</h3>
             <p>Average anxiety scores at the lowest and highest stress levels.</p>
         </div>
-
         <div class="summary-stat">
             <strong>98%</strong>
             <h3>Sleep Duration</h3>
             <p>Percentage of the high-anxiety group sleeping less than six hours.</p>
         </div>
-
+        <div class="summary-stat">
+            <strong>53.6%</strong>
+            <h3>Personal Background</h3>
+            <p>Percentage of the high-anxiety group with both a family history of anxiety and a recent major life event.</p>
+        </div>
     </div>
 
     <div class="summary-discussion">
@@ -612,12 +697,20 @@
             The Sankey diagram further highlighted the connections
             between stress, sleep, and anxiety.
         </p>
+        <p>
+    Our analysis of personal background revealed that the
+    largest group among individuals with high anxiety scores
+    had both a family history of anxiety and a recent major
+    life event. This highlights the importance of considering
+    personal background alongside everyday lifestyle habits.
+</p>
 
         <p>
-            Overall, our findings suggest that examining lifestyle
-            factors together can provide valuable insight into
-            differences in anxiety levels within our dataset.
-        </p>
+    Overall, our findings suggest that examining lifestyle
+    habits and personal background together can provide
+    valuable insight into differences in anxiety levels
+    within our dataset.
+</p>
 
     </div>
 
@@ -635,13 +728,14 @@
 
         <div class="reflection-item">
             <h3>Future Research</h3>
-            <p>
-                We would like to explore additional factors such as
-                physical activity, alcohol consumption, and family
-                history, include all gender categories, and examine
-                how changes in lifestyle habits relate to anxiety
-                over time.
-            </p>
+           <p>
+    In the future, we would like to explore additional
+    factors such as age, physical symptoms, medication,
+    and therapy sessions. We would also like to investigate
+    how personal background and lifestyle habits interact
+    over time and whether similar patterns appear in
+    other datasets.
+</p>
         </div>
 
     </div>

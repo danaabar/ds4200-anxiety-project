@@ -1,4 +1,3 @@
-
 :root {
     --navy: #14283f;
     --ivory: #f7f6f2;
@@ -156,10 +155,11 @@ nav span {
 
 .chart-container {
     background: white;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    margin: 20px 0;
-    padding: 15px;
+    border: 1px solid #dce2e5;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 25px auto;
+    width: 100%;
     overflow: auto;
 }
 
@@ -167,23 +167,27 @@ nav span {
     display: block;
     width: 100%;
     border: none;
-    background: white;
+    margin: 0 auto;
 }
 
 .gender-chart {
-    height: 600px;
+    max-width: 700px;
+    height: 540px;
 }
 
 .lifestyle-chart {
-    height: 900px;
+    max-width: 850px;
+    height: 680px;
 }
 
 .occupation-chart {
-    height: 700px;
+    max-width: 800px;
+    height: 550px;
 }
 
 .sankey-chart {
-    height: 600px;
+    max-width: 1000px;
+    height: 550px;
 }
 
 /* Chart explanations */
@@ -803,4 +807,52 @@ a:focus-visible {
 .research-nav .home-link:hover {
     background: #14283f;
     color: white;
+}
+.background-chart {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    height: 570px;
+    margin: 0 auto;
+    border: none;
+}
+
+/* Four-column numerical summary */
+#conclusion .summary-stats {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0;
+    padding: 18px 0;
+}
+#conclusion .summary-stat strong {
+    font-size: clamp(22px, 2.5vw, 32px);
+}
+@media (max-width: 900px) {
+    #conclusion .summary-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        row-gap: 20px;
+    }
+    #conclusion .summary-stat:nth-child(2) { border-right: none; }
+}
+@media (max-width: 500px) {
+    #conclusion .summary-stats { grid-template-columns: 1fr; }
+    #conclusion .summary-stat { border-right: none; }
+}
+#background .finding-stat {
+    border-right: 1px solid #dce2e5;
+    padding-right: 25px;
+}
+
+#background .finding-stat strong {
+    display: block;
+    font-size: 64px;
+    font-weight: 700;
+    color: #11736d;
+    line-height: 1.1;
+    margin-bottom: 12px;
+}
+
+#background .finding-stat p {
+    margin: 0;
+    font-size: 16px;
+    font-weight: normal;
 }

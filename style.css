@@ -237,3 +237,14 @@ p.analysis-scope {
     padding-top: 15px;
     padding-bottom: 20px;
 }
+.background-question {
+    grid-column: 1 / -1;
+    width: calc((100% - 20px) / 2);
+    justify-self: center;
+}
+
+@media (max-width: 600px) {
+    .background-question {
+        width: 100%;
+    }
+}
